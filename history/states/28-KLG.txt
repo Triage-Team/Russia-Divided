@@ -1,17 +1,21 @@
-state = {
-    id = 28
-    name = "STATE_28"
-    manpower = 1070000
-    state_category = city
-    history = {
-        owner = KLG
-        add_core_of = KLG
-        victory_points = { 7904 10 }
-        victory_points = { 1705 5 }
-        buildings = {
-            infrastructure = 2
-            industrial_complex = 2
-        }
-    }
-    provinces = { 402 969 1705 3587 4086 6728 7891 7904 }
+state = { 
+	id = 28 
+	name = "STATE_28" 
+	manpower = 1070000 
+	
+	state_category = city 
+	history = { 
+		owner = KLG 
+		
+		victory_points = { 1705 5 }
+		victory_points = { 7904 10 }
+		
+		buildings = { 
+			infrastructure = 2 
+			industrial_complex = 2 
+		}
+		
+		add_core_of = KLG 
+	}
+	provinces = { 402 969 1705 3587 4086 6728 7891 7904 }
 }

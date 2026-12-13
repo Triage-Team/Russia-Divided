@@ -1,18 +1,22 @@
-state = {
-    id = 16
-    name = "STATE_16"
-    manpower = 2380000
-    state_category = large_city
-    history = {
-        owner = BSR
-        add_core_of = BSR
-        victory_points = { 6179 20 }
-        victory_points = { 7869 5 }
-        victory_points = { 4333 5 }
-        buildings = {
-            infrastructure = 3
-            industrial_complex = 3
-        }
-    }
-    provinces = { 185 346 378 1567 1625 2989 4232 4333 4639 4658 4882 5165 5585 6179 6663 6681 7783 7823 7837 7856 7869 7883 7889 }
+state = { 
+	id = 16 
+	name = "STATE_16" 
+	manpower = 2380000 
+	
+	state_category = large_city 
+	history = { 
+		owner = BSR 
+		
+		victory_points = { 4333 5 }
+		victory_points = { 6179 20 }
+		victory_points = { 7869 5 }
+		
+		buildings = { 
+			infrastructure = 3 
+			industrial_complex = 3 
+		}
+		
+		add_core_of = BSR 
+	}
+	provinces = { 185 346 378 1567 1625 2989 4232 4333 4639 4658 4882 5165 5585 6179 6663 6681 7783 7823 7837 7856 7869 7883 7889 }
 }

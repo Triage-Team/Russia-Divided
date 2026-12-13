@@ -1,16 +1,20 @@
-state = {
-    id = 12
-    name = "STATE_12"
-    manpower = 430000
-    state_category = large_town
-    history = {
-        owner = LTG
-        add_core_of = LTG
-        victory_points = { 298 10 }
-        buildings = {
-            infrastructure = 2
-            industrial_complex = 1
-        }
-    }
-    provinces = { 298 2629 3570 4164 4167 5180 7561 7577 7579 7602 7616 }
+state = { 
+	id = 12 
+	name = "STATE_12" 
+	manpower = 430000 
+	
+	state_category = large_town 
+	history = { 
+		owner = LTG 
+		
+		victory_points = { 298 10 }
+		
+		buildings = { 
+			infrastructure = 2 
+			industrial_complex = 1 
+		}
+		
+		add_core_of = LTG 
+	}
+	provinces = { 298 2629 3570 4164 4167 5180 7561 7577 7579 7602 7616 }
 }

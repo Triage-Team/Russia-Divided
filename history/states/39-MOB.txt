@@ -1,17 +1,21 @@
-state = {
-    id = 39
-    name = "STATE_39"
-    manpower = 3960000
-    state_category = metropolis
-    history = {
-        owner = MOB
-        add_core_of = MOB
-        victory_points = { 5026 20 }
-        victory_points = { 6523 5 }
-        buildings = {
-            infrastructure = 3
-            industrial_complex = 5
-        }
-    }
-    provinces = { 811 3058 3402 3939 5026 6490 6523 7824 7828 7838 7863 7874 }
+state = { 
+	id = 39 
+	name = "STATE_39" 
+	manpower = 3960000 
+	
+	state_category = metropolis 
+	history = { 
+		owner = MOB 
+		
+		victory_points = { 5026 20 }
+		victory_points = { 6523 5 }
+		
+		buildings = { 
+			infrastructure = 3 
+			industrial_complex = 5 
+		}
+		
+		add_core_of = MOB 
+	}
+	provinces = { 811 3058 3402 3939 5026 6490 6523 7824 7828 7838 7863 7874 }
 }

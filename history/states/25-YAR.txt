@@ -1,18 +1,22 @@
-state = {
-    id = 25
-    name = "STATE_25"
-    manpower = 2370000
-    state_category = large_city
-    history = {
-        owner = YAR
-        add_core_of = YAR
-        victory_points = { 7842 20 }
-        victory_points = { 3539 5 }
-        victory_points = { 7818 5 }
-        buildings = {
-            infrastructure = 3
-            industrial_complex = 3
-        }
-    }
-    provinces = { 893 2108 2406 2452 2628 3539 3823 7818 7842 7852 7895 }
+state = { 
+	id = 25 
+	name = "STATE_25" 
+	manpower = 2370000 
+	
+	state_category = large_city 
+	history = { 
+		owner = YAR 
+		
+		victory_points = { 3539 5 }
+		victory_points = { 7818 5 }
+		victory_points = { 7842 20 }
+		
+		buildings = { 
+			infrastructure = 3 
+			industrial_complex = 3 
+		}
+		
+		add_core_of = YAR 
+	}
+	provinces = { 893 2108 2406 2452 2628 3539 3823 7818 7842 7852 7895 }
 }

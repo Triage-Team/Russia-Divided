@@ -1,16 +1,20 @@
-state = {
-    id = 4
-    name = "STATE_4"
-    manpower = 790000
-    state_category = city
-    history = {
-        owner = KAR
-        add_core_of = KAR
-        victory_points = { 2456 10 }
-        buildings = {
-            infrastructure = 2
-            industrial_complex = 1
-        }
-    }
-    provinces = { 107 362 895 1007 1239 1296 1351 2045 2064 2156 2180 2250 2456 2592 2598 2663 2927 3210 3302 3764 3889 3893 4235 4387 4585 4713 4995 5678 5701 5741 6073 6092 6416 6643 6779 6782 7199 7201 7216 7220 7276 7290 7378 7396 7402 7413 7436 7472 7489 7506 7521 7533 7536 }
+state = { 
+	id = 4 
+	name = "STATE_4" 
+	manpower = 790000 
+	
+	state_category = city 
+	history = { 
+		owner = KAR 
+		
+		victory_points = { 2456 10 }
+		
+		buildings = { 
+			infrastructure = 2 
+			industrial_complex = 1 
+		}
+		
+		add_core_of = KAR 
+	}
+	provinces = { 107 362 895 1007 1239 1296 1351 2045 2064 2156 2180 2250 2456 2592 2598 2663 2927 3210 3302 3764 3889 3893 4235 4387 4585 4713 4995 5678 5701 5741 6073 6092 6416 6643 6779 6782 7199 7201 7216 7220 7276 7290 7378 7396 7402 7413 7436 7472 7489 7506 7521 7533 7536 }
 }

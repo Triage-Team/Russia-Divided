@@ -1,16 +1,20 @@
-state = {
-    id = 41
-    name = "STATE_41"
-    manpower = 950000
-    state_category = city
-    history = {
-        owner = KLM
-        add_core_of = KLM
-        victory_points = { 6736 10 }
-        buildings = {
-            infrastructure = 2
-            industrial_complex = 2
-        }
-    }
-    provinces = { 3714 6736 7905 7921 7930 7942 }
+state = { 
+	id = 41 
+	name = "STATE_41" 
+	manpower = 950000 
+	
+	state_category = city 
+	history = { 
+		owner = KLM 
+		
+		victory_points = { 6736 10 }
+		
+		buildings = { 
+			infrastructure = 2 
+			industrial_complex = 2 
+		}
+		
+		add_core_of = KLM 
+	}
+	provinces = { 3714 6736 7905 7921 7930 7942 }
 }

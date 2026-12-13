@@ -1,17 +1,21 @@
-state = {
-    id = 18
-    name = "STATE_18"
-    manpower = 1950000
-    state_category = large_city
-    history = {
-        owner = GRD
-        add_core_of = GRD
-        victory_points = { 7653 10 }
-        victory_points = { 958 5 }
-        buildings = {
-            infrastructure = 3
-            industrial_complex = 3
-        }
-    }
-    provinces = { 958 1563 1779 2139 3789 4077 4156 4564 5240 5599 6235 7653 7668 7672 7688 7691 7705 }
+state = { 
+	id = 18 
+	name = "STATE_18" 
+	manpower = 1950000 
+	
+	state_category = large_city 
+	history = { 
+		owner = GRD 
+		
+		victory_points = { 958 5 }
+		victory_points = { 7653 10 }
+		
+		buildings = { 
+			infrastructure = 3 
+			industrial_complex = 3 
+		}
+		
+		add_core_of = GRD 
+	}
+	provinces = { 958 1563 1779 2139 3789 4077 4156 4564 5240 5599 6235 7653 7668 7672 7688 7691 7705 }
 }

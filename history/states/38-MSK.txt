@@ -1,16 +1,20 @@
-state = {
-    id = 38
-    name = "STATE_38"
-    manpower = 7600000
-    state_category = metropolis
-    history = {
-        owner = MSK
-        add_core_of = MSK
-        victory_points = { 7860 20 }
-        buildings = {
-            infrastructure = 3
-            industrial_complex = 6
-        }
-    }
-    provinces = { 7860 7864 }
+state = { 
+	id = 38 
+	name = "STATE_38" 
+	manpower = 7600000 
+	
+	state_category = metropolis 
+	history = { 
+		owner = MSK 
+		
+		victory_points = { 7860 20 }
+		
+		buildings = { 
+			infrastructure = 3 
+			industrial_complex = 6 
+		}
+		
+		add_core_of = MSK 
+	}
+	provinces = { 7860 7864 }
 }

@@ -1,17 +1,21 @@
-state = {
-    id = 19
-    name = "STATE_19"
-    manpower = 1090000
-    state_category = city
-    history = {
-        owner = PLS
-        add_core_of = PLS
-        victory_points = { 3589 10 }
-        victory_points = { 4259 5 }
-        buildings = {
-            infrastructure = 2
-            industrial_complex = 2
-        }
-    }
-    provinces = { 490 3544 3589 4259 4593 4781 5444 5494 5961 6528 7754 7792 }
+state = { 
+	id = 19 
+	name = "STATE_19" 
+	manpower = 1090000 
+	
+	state_category = city 
+	history = { 
+		owner = PLS 
+		
+		victory_points = { 3589 10 }
+		victory_points = { 4259 5 }
+		
+		buildings = { 
+			infrastructure = 2 
+			industrial_complex = 2 
+		}
+		
+		add_core_of = PLS 
+	}
+	provinces = { 490 3544 3589 4259 4593 4781 5444 5494 5961 6528 7754 7792 }
 }

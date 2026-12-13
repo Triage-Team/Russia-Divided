@@ -1,17 +1,21 @@
-state = {
-    id = 3
-    name = "STATE_3"
-    manpower = 7200000
-    state_category = metropolis
-    history = {
-        owner = SPB
-        add_core_of = SPB
-        victory_points = { 6047 20 }
-        victory_points = { 5124 5 }
-        buildings = {
-            infrastructure = 3
-            industrial_complex = 6
-        }
-    }
-    provinces = { 62 168 861 1734 1949 2072 2366 2666 2681 2774 2919 3008 3066 3313 3437 3473 3847 4044 4101 4296 4298 4887 4925 4981 5124 5213 5423 5425 5617 5719 6047 6161 6344 6610 6638 6794 7470 7485 7497 7505 7511 7520 7522 7540 7543 7558 7595 7599 7615 7639 7659 }
+state = { 
+	id = 3 
+	name = "STATE_3" 
+	manpower = 7200000 
+	
+	state_category = metropolis 
+	history = { 
+		owner = SPB 
+		
+		victory_points = { 5124 5 }
+		victory_points = { 6047 20 }
+		
+		buildings = { 
+			infrastructure = 3 
+			industrial_complex = 6 
+		}
+		
+		add_core_of = SPB 
+	}
+	provinces = { 62 168 861 1734 1949 2072 2366 2666 2681 2774 2919 3008 3066 3313 3437 3473 3847 4044 4101 4296 4298 4887 4925 4981 5124 5213 5423 5425 5617 5719 6047 6161 6344 6610 6638 6794 7470 7485 7497 7505 7511 7520 7522 7540 7543 7558 7595 7599 7615 7639 7659 }
 }

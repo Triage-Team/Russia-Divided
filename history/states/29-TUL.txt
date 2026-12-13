@@ -1,17 +1,21 @@
-state = {
-    id = 29
-    name = "STATE_29"
-    manpower = 1840000
-    state_category = large_city
-    history = {
-        owner = TUL
-        add_core_of = TUL
-        victory_points = { 1194 10 }
-        victory_points = { 2232 5 }
-        buildings = {
-            infrastructure = 3
-            industrial_complex = 3
-        }
-    }
-    provinces = { 400 1194 2232 5000 5592 5877 6535 7938 }
+state = { 
+	id = 29 
+	name = "STATE_29" 
+	manpower = 1840000 
+	
+	state_category = large_city 
+	history = { 
+		owner = TUL 
+		
+		victory_points = { 1194 10 }
+		victory_points = { 2232 5 }
+		
+		buildings = { 
+			infrastructure = 3 
+			industrial_complex = 3 
+		}
+		
+		add_core_of = TUL 
+	}
+	provinces = { 400 1194 2232 5000 5592 5877 6535 7938 }
 }
