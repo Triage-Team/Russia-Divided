@@ -1,0 +1,12 @@
+characters = {
+    POM_rd_head = {
+        name = RD_POM_leader
+        portraits = { civilian = { large = "GFX_RD_POM_card" } }
+        country_leader = {
+            ideology = rd_line_5
+            desc = RD_POM_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

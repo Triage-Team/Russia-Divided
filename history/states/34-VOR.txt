@@ -1,0 +1,17 @@
+state = {
+    id = 34
+    name = "STATE_34"
+    manpower = 3710000
+    state_category = metropolis
+    history = {
+        owner = VOR
+        add_core_of = VOR
+        victory_points = { 1144 20 }
+        victory_points = { 5033 5 }
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 5
+        }
+    }
+    provinces = { 1074 1144 1926 1940 2468 2494 3119 3712 3924 4176 4281 4393 4680 5033 5176 5643 6142 6199 6588 8002 8041 8096 8103 8127 8210 }
+}

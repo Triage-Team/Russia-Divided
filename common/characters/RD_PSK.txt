@@ -1,0 +1,12 @@
+characters = {
+    PSK_rd_head = {
+        name = RD_PSK_leader
+        portraits = { civilian = { large = "GFX_RD_PSK_card" } }
+        country_leader = {
+            ideology = rd_garrison
+            desc = RD_PSK_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

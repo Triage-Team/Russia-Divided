@@ -1,0 +1,12 @@
+characters = {
+    KLG_rd_head = {
+        name = RD_KLG_leader
+        portraits = { civilian = { large = "GFX_RD_KLG_card" } }
+        country_leader = {
+            ideology = rd_tech
+            desc = RD_KLG_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

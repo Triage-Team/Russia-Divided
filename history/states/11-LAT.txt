@@ -1,0 +1,16 @@
+state = {
+    id = 11
+    name = "STATE_11"
+    manpower = 2230000
+    state_category = large_city
+    history = {
+        owner = LAT
+        add_core_of = LAT
+        victory_points = { 3600 20 }
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 3
+        }
+    }
+    provinces = { 405 2677 3600 5153 5330 5377 5516 5646 6009 6137 6488 6764 7477 7493 7504 7526 7547 }
+}

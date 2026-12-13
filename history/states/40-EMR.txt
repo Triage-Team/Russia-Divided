@@ -1,0 +1,16 @@
+state = {
+    id = 40
+    name = "STATE_40"
+    manpower = 1350000
+    state_category = city
+    history = {
+        owner = EMR
+        add_core_of = EMR
+        victory_points = { 4389 10 }
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+        }
+    }
+    provinces = { 4389 5371 6595 7873 }
+}

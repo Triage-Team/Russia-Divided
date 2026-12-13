@@ -1,0 +1,16 @@
+state = {
+    id = 13
+    name = "STATE_13"
+    manpower = 830000
+    state_category = city
+    history = {
+        owner = PSK
+        add_core_of = PSK
+        victory_points = { 5729 10 }
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+        }
+    }
+    provinces = { 436 489 628 876 4385 4576 5472 5729 7662 7693 7695 }
+}

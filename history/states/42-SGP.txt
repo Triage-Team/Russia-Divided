@@ -1,0 +1,16 @@
+state = {
+    id = 42
+    name = "STATE_42"
+    manpower = 550000
+    state_category = city
+    history = {
+        owner = SGP
+        add_core_of = SGP
+        victory_points = { 5327 10 }
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+        }
+    }
+    provinces = { 5327 7850 }
+}

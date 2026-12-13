@@ -1,0 +1,12 @@
+characters = {
+    EST_rd_head = {
+        name = RD_EST_leader
+        portraits = { civilian = { large = "GFX_RD_EST_card" } }
+        country_leader = {
+            ideology = rd_line_6
+            desc = RD_EST_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

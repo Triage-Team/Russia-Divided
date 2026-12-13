@@ -1,0 +1,12 @@
+characters = {
+    RUS_rd_head = {
+        name = RD_RUS_leader
+        portraits = { civilian = { large = "GFX_RD_RUS_card" } }
+        country_leader = {
+            ideology = rd_line_4
+            desc = RD_RUS_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

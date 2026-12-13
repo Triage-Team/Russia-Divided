@@ -1,0 +1,17 @@
+capital = 41
+set_research_slots = 2
+set_stability = 0.57
+set_war_support = 0.36
+set_politics = {
+    ruling_party = neutrality
+    last_election = "1991.6.12"
+    election_frequency = 48
+    elections_allowed = no
+}
+set_popularities = {
+    neutrality = 59
+    communism = 20
+    rd_presidential = 13
+    rd_nationalism = 8
+}
+recruit_character = KLM_rd_head

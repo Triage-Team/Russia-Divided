@@ -1,0 +1,16 @@
+state = {
+    id = 26
+    name = "STATE_26"
+    manpower = 1290000
+    state_category = city
+    history = {
+        owner = IVN
+        add_core_of = IVN
+        victory_points = { 7865 10 }
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+        }
+    }
+    provinces = { 1068 3408 4764 5686 5836 6162 7865 7898 7907 }
+}

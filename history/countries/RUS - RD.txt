@@ -1,0 +1,17 @@
+capital = 43
+set_research_slots = 3
+set_stability = 0.51
+set_war_support = 0.24
+set_politics = {
+    ruling_party = democratic
+    last_election = "1991.6.12"
+    election_frequency = 48
+    elections_allowed = yes
+}
+set_popularities = {
+    democratic = 56
+    rd_conservative = 22
+    rd_socdem = 14
+    rd_natdem = 8
+}
+recruit_character = RUS_rd_head

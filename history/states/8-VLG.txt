@@ -1,0 +1,17 @@
+state = {
+    id = 8
+    name = "STATE_8"
+    manpower = 1350000
+    state_category = city
+    history = {
+        owner = VLG
+        add_core_of = VLG
+        victory_points = { 5681 10 }
+        victory_points = { 7725 5 }
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+        }
+    }
+    provinces = { 182 207 447 504 515 542 922 959 971 1035 1381 1444 1497 1548 1624 1845 1852 2005 2052 2731 2804 2920 2937 3029 3085 3177 3229 3290 3298 3360 3591 3664 3765 4094 4276 4380 4500 4505 4688 4920 5164 5681 5727 6129 6210 6403 7605 7612 7676 7686 7692 7701 7716 7725 7732 7756 7775 7802 7805 }
+}

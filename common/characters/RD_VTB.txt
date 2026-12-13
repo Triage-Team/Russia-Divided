@@ -1,0 +1,12 @@
+characters = {
+    VTB_rd_head = {
+        name = RD_VTB_leader
+        portraits = { civilian = { large = "GFX_RD_VTB_card" } }
+        country_leader = {
+            ideology = rd_strike
+            desc = RD_VTB_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

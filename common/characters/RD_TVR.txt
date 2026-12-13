@@ -1,0 +1,12 @@
+characters = {
+    TVR_rd_head = {
+        name = RD_TVR_leader
+        portraits = { civilian = { large = "GFX_RD_TVR_card" } }
+        country_leader = {
+            ideology = rd_line_5
+            desc = RD_TVR_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

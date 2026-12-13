@@ -1,0 +1,324 @@
+ideologies = {
+    rd_totalism = {
+        types = {
+            rd_line_0 = { }
+        }
+        dynamic_faction_names = { "RD_BLOC_0" }
+        color = { 134 22 49 }
+        rules = {
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_guarantee_other_ideologies = yes
+        }
+        modifiers = {
+            generate_wargoal_tension = 0
+            join_faction_tension = 0
+            guarantee_tension = 0
+            lend_lease_tension = 0
+            send_volunteers_tension = 0.05
+        }
+        ai_communism = yes
+        can_be_boosted = yes
+        war_impact_on_world_tension = 0.25
+        faction_impact_on_world_tension = 0.25
+    }
+    communism = {
+        types = {
+            rd_line_1 = { }
+            rd_planning = { can_be_randomly_selected = no }
+            rd_bssr = { can_be_randomly_selected = no }
+            rd_agrcom = { can_be_randomly_selected = no }
+            rd_sovlaw = { can_be_randomly_selected = no }
+            rd_gkchp = { can_be_randomly_selected = no }
+        }
+        dynamic_faction_names = { "RD_BLOC_1" }
+        color = { 212 50 54 }
+        rules = {
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_guarantee_other_ideologies = yes
+        }
+        modifiers = {
+            generate_wargoal_tension = 0
+            join_faction_tension = 0
+            guarantee_tension = 0
+            lend_lease_tension = 0
+            send_volunteers_tension = 0.05
+        }
+        ai_communism = yes
+        can_be_boosted = yes
+        war_impact_on_world_tension = 0.25
+        faction_impact_on_world_tension = 0.25
+    }
+    rd_socialism = {
+        types = {
+            rd_line_2 = { }
+            rd_apparatus = { can_be_randomly_selected = no }
+            rd_workers = { can_be_randomly_selected = no }
+        }
+        dynamic_faction_names = { "RD_BLOC_2" }
+        color = { 230 108 101 }
+        rules = {
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_guarantee_other_ideologies = yes
+        }
+        modifiers = {
+            generate_wargoal_tension = 0
+            join_faction_tension = 0
+            guarantee_tension = 0
+            lend_lease_tension = 0
+            send_volunteers_tension = 0.05
+        }
+        ai_communism = yes
+        can_be_boosted = yes
+        war_impact_on_world_tension = 0.25
+        faction_impact_on_world_tension = 0.25
+    }
+    rd_socdem = {
+        types = {
+            rd_line_3 = { }
+            rd_autonomy = { can_be_randomly_selected = no }
+            rd_strike = { can_be_randomly_selected = no }
+        }
+        dynamic_faction_names = { "RD_BLOC_3" }
+        color = { 233 142 170 }
+        rules = {
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_guarantee_other_ideologies = yes
+        }
+        modifiers = {
+            generate_wargoal_tension = 0.15
+            join_faction_tension = 0
+            guarantee_tension = 0
+            lend_lease_tension = 0
+            send_volunteers_tension = 0.05
+        }
+        ai_democratic = yes
+        can_be_boosted = yes
+        war_impact_on_world_tension = 0.25
+        faction_impact_on_world_tension = 0.25
+    }
+    democratic = {
+        types = {
+            rd_line_4 = { }
+            rd_fed = { can_be_randomly_selected = no }
+            rd_tech = { can_be_randomly_selected = no }
+            rd_parl = { can_be_randomly_selected = no }
+            rd_municipal = { can_be_randomly_selected = no }
+        }
+        dynamic_faction_names = { "RD_BLOC_4" }
+        color = { 78 174 223 }
+        rules = {
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_guarantee_other_ideologies = yes
+        }
+        modifiers = {
+            generate_wargoal_tension = 0.15
+            join_faction_tension = 0
+            guarantee_tension = 0
+            lend_lease_tension = 0
+            send_volunteers_tension = 0.05
+        }
+        ai_democratic = yes
+        can_be_boosted = yes
+        war_impact_on_world_tension = 0.25
+        faction_impact_on_world_tension = 0.25
+    }
+    rd_conservative = {
+        types = {
+            rd_line_5 = { }
+            rd_agrarian = { can_be_randomly_selected = no }
+            rd_local = { can_be_randomly_selected = no }
+            rd_industry = { can_be_randomly_selected = no }
+            rd_orthodox = { can_be_randomly_selected = no }
+        }
+        dynamic_faction_names = { "RD_BLOC_5" }
+        color = { 53 101 183 }
+        rules = {
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_guarantee_other_ideologies = yes
+        }
+        modifiers = {
+            generate_wargoal_tension = 0.15
+            join_faction_tension = 0
+            guarantee_tension = 0
+            lend_lease_tension = 0
+            send_volunteers_tension = 0.05
+        }
+        ai_democratic = yes
+        can_be_boosted = yes
+        war_impact_on_world_tension = 0.25
+        faction_impact_on_world_tension = 0.25
+    }
+    rd_natdem = {
+        types = {
+            rd_line_6 = { }
+            rd_minority = { can_be_randomly_selected = no }
+        }
+        dynamic_faction_names = { "RD_BLOC_6" }
+        color = { 36 159 150 }
+        rules = {
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_guarantee_other_ideologies = yes
+        }
+        modifiers = {
+            generate_wargoal_tension = 0.15
+            join_faction_tension = 0
+            guarantee_tension = 0
+            lend_lease_tension = 0
+            send_volunteers_tension = 0.05
+        }
+        ai_democratic = yes
+        can_be_boosted = yes
+        war_impact_on_world_tension = 0.25
+        faction_impact_on_world_tension = 0.25
+    }
+    rd_presidential = {
+        types = {
+            rd_line_7 = { }
+            rd_patriot = { can_be_randomly_selected = no }
+        }
+        dynamic_faction_names = { "RD_BLOC_7" }
+        color = { 107 137 159 }
+        rules = {
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_guarantee_other_ideologies = yes
+        }
+        modifiers = {
+            generate_wargoal_tension = 0
+            join_faction_tension = 0
+            guarantee_tension = 0
+            lend_lease_tension = 0
+            send_volunteers_tension = 0.05
+        }
+        ai_neutral = yes
+        can_be_boosted = yes
+        war_impact_on_world_tension = 0.25
+        faction_impact_on_world_tension = 0.25
+    }
+    neutrality = {
+        types = {
+            rd_line_8 = { }
+            rd_fleet = { can_be_randomly_selected = no }
+            rd_garrison = { can_be_randomly_selected = no }
+            rd_board = { can_be_randomly_selected = no }
+        }
+        dynamic_faction_names = { "RD_BLOC_8" }
+        color = { 134 136 130 }
+        rules = {
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_guarantee_other_ideologies = yes
+        }
+        modifiers = {
+            generate_wargoal_tension = 0
+            join_faction_tension = 0
+            guarantee_tension = 0
+            lend_lease_tension = 0
+            send_volunteers_tension = 0.05
+        }
+        ai_neutral = yes
+        can_be_boosted = yes
+        war_impact_on_world_tension = 0.25
+        faction_impact_on_world_tension = 0.25
+    }
+    rd_nationalism = {
+        types = {
+            rd_line_9 = { }
+        }
+        dynamic_faction_names = { "RD_BLOC_9" }
+        color = { 177 107 58 }
+        rules = {
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_guarantee_other_ideologies = yes
+        }
+        modifiers = {
+            generate_wargoal_tension = 0
+            join_faction_tension = 0
+            guarantee_tension = 0
+            lend_lease_tension = 0
+            send_volunteers_tension = 0.05
+        }
+        ai_neutral = yes
+        can_be_boosted = yes
+        war_impact_on_world_tension = 0.25
+        faction_impact_on_world_tension = 0.25
+    }
+    fascism = {
+        types = {
+            rd_line_10 = { }
+        }
+        dynamic_faction_names = { "RD_BLOC_10" }
+        color = { 57 53 63 }
+        rules = {
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_guarantee_other_ideologies = yes
+        }
+        modifiers = {
+            generate_wargoal_tension = 0
+            join_faction_tension = 0
+            guarantee_tension = 0
+            lend_lease_tension = 0
+            send_volunteers_tension = 0.05
+        }
+        ai_fascism = yes
+        can_be_boosted = yes
+        war_impact_on_world_tension = 0.25
+        faction_impact_on_world_tension = 0.25
+    }
+    rd_tradition = {
+        types = {
+            rd_line_11 = { }
+        }
+        dynamic_faction_names = { "RD_BLOC_11" }
+        color = { 141 92 164 }
+        rules = {
+            can_declare_war_on_same_ideology = yes
+            can_force_government = yes
+            can_send_volunteers = yes
+            can_puppet = yes
+            can_guarantee_other_ideologies = yes
+        }
+        modifiers = {
+            generate_wargoal_tension = 0
+            join_faction_tension = 0
+            guarantee_tension = 0
+            lend_lease_tension = 0
+            send_volunteers_tension = 0.05
+        }
+        ai_neutral = yes
+        can_be_boosted = yes
+        war_impact_on_world_tension = 0.25
+        faction_impact_on_world_tension = 0.25
+    }
+}

@@ -1,0 +1,16 @@
+state = {
+    id = 23
+    name = "STATE_23"
+    manpower = 1150000
+    state_category = city
+    history = {
+        owner = SML
+        add_core_of = SML
+        victory_points = { 655 10 }
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+        }
+    }
+    provinces = { 108 655 1923 2457 3128 3708 3721 4117 4628 6254 6304 6424 7804 7817 }
+}

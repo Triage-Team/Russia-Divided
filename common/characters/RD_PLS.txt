@@ -1,0 +1,12 @@
+characters = {
+    PLS_rd_head = {
+        name = RD_PLS_leader
+        portraits = { civilian = { large = "GFX_RD_PLS_card" } }
+        country_leader = {
+            ideology = rd_local
+            desc = RD_PLS_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

@@ -1,0 +1,12 @@
+characters = {
+    SOV_rd_head = {
+        name = RD_SOV_leader
+        portraits = { civilian = { large = "GFX_RD_SOV_card" } }
+        country_leader = {
+            ideology = rd_sovlaw
+            desc = RD_SOV_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

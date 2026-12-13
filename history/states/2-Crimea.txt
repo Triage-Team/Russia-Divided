@@ -1,13 +1,18 @@
-state = { 
-	id = 2 
-	name = "STATE_2" 
-	manpower = 1000000 
-	
-	state_category = city 
-	buildings_max_level_factor = 1 
-	local_supplies = 0 
-	history = { 
-		owner = CRI 
-	}
-	provinces = { 1414 1556 1870 3351 4494 4830 5089 5179 5480 5677 6146 6314 6566 6608 8212 8244 8253 8272 8275 8279 8280 8293 8306 10565 }
+state = {
+    id = 2
+    name = "STATE_2"
+    manpower = 2440000
+    state_category = large_city
+    history = {
+        owner = CRI
+        add_core_of = CRI
+        victory_points = { 8275 20 }
+        victory_points = { 1556 5 }
+        victory_points = { 6314 5 }
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 3
+        }
+    }
+    provinces = { 1414 1556 1870 3351 4494 4830 5089 5179 5480 5677 6146 6314 6566 6608 8212 8244 8253 8272 8275 8279 8280 8293 8306 10565 }
 }

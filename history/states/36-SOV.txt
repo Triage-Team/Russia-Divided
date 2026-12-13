@@ -1,0 +1,16 @@
+state = {
+    id = 36
+    name = "STATE_36"
+    manpower = 180000
+    state_category = large_town
+    history = {
+        owner = SOV
+        add_core_of = SOV
+        victory_points = { 2622 20 }
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 1
+        }
+    }
+    provinces = { 2622 }
+}

@@ -1,0 +1,12 @@
+characters = {
+    NFL_rd_head = {
+        name = RD_NFL_leader
+        portraits = { civilian = { large = "GFX_RD_NFL_card" } }
+        country_leader = {
+            ideology = rd_fleet
+            desc = RD_NFL_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

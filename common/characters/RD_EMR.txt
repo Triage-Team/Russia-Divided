@@ -1,0 +1,12 @@
+characters = {
+    EMR_rd_head = {
+        name = RD_EMR_leader
+        portraits = { civilian = { large = "GFX_RD_EMR_card" } }
+        country_leader = {
+            ideology = rd_workers
+            desc = RD_EMR_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

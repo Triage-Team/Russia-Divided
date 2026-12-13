@@ -1,0 +1,18 @@
+bookmarks = {
+    bookmark = {
+        name = RD_START
+        desc = RD_START_DESC
+        date = 1991.10.1.12
+        picture = GFX_RD_start
+        default = yes
+        default_country = RUS
+        RUS = { history = RD_RUS_bio ideology = democratic }
+        CRI = { history = RD_CRI_bio ideology = communism }
+        SOV = { history = RD_SOV_bio ideology = communism }
+        VSR = { history = RD_VSR_bio ideology = democratic }
+        MSK = { history = RD_MSK_bio ideology = democratic }
+        RSF = { history = RD_RSF_bio ideology = rd_presidential }
+        SPB = { history = RD_SPB_bio ideology = democratic }
+        "---" = { history = RD_OTHER }
+    }
+}
