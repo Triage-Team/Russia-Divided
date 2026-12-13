@@ -1,0 +1,12 @@
+characters = {
+    YAR_rd_head = {
+        name = RD_YAR_leader
+        portraits = { civilian = { large = "GFX_RD_YAR_card" } }
+        country_leader = {
+            ideology = rd_fed
+            desc = RD_YAR_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

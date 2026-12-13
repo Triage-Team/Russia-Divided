@@ -1,0 +1,12 @@
+characters = {
+    TMB_rd_head = {
+        name = RD_TMB_leader
+        portraits = { civilian = { large = "GFX_RD_TMB_card" } }
+        country_leader = {
+            ideology = rd_line_1
+            desc = RD_TMB_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

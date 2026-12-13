@@ -1,0 +1,17 @@
+capital = 40
+set_research_slots = 2
+set_stability = 0.45
+set_war_support = 0.36
+set_politics = {
+    ruling_party = rd_socialism
+    last_election = "1991.6.12"
+    election_frequency = 48
+    elections_allowed = no
+}
+set_popularities = {
+    rd_socialism = 53
+    communism = 23
+    rd_socdem = 15
+    rd_conservative = 9
+}
+recruit_character = EMR_rd_head

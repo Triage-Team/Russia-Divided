@@ -1,0 +1,12 @@
+characters = {
+    TUL_rd_head = {
+        name = RD_TUL_leader
+        portraits = { civilian = { large = "GFX_RD_TUL_card" } }
+        country_leader = {
+            ideology = rd_agrcom
+            desc = RD_TUL_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

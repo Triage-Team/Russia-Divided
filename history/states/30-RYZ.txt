@@ -1,0 +1,16 @@
+state = {
+    id = 30
+    name = "STATE_30"
+    manpower = 1340000
+    state_category = city
+    history = {
+        owner = RYZ
+        add_core_of = RYZ
+        victory_points = { 5483 10 }
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+        }
+    }
+    provinces = { 1471 1555 1745 3216 3622 4198 4805 5483 6187 6730 7950 8017 }
+}

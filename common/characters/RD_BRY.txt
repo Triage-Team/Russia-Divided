@@ -1,0 +1,12 @@
+characters = {
+    BRY_rd_head = {
+        name = RD_BRY_leader
+        portraits = { civilian = { large = "GFX_RD_BRY_card" } }
+        country_leader = {
+            ideology = rd_line_1
+            desc = RD_BRY_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

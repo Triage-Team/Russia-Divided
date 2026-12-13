@@ -1,0 +1,12 @@
+characters = {
+    BSR_rd_head = {
+        name = RD_BSR_leader
+        portraits = { civilian = { large = "GFX_RD_BSR_card" } }
+        country_leader = {
+            ideology = rd_bssr
+            desc = RD_BSR_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

@@ -1,0 +1,16 @@
+state = {
+    id = 27
+    name = "STATE_27"
+    manpower = 1640000
+    state_category = city
+    history = {
+        owner = VLD
+        add_core_of = VLD
+        victory_points = { 4484 10 }
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 2
+        }
+    }
+    provinces = { 1867 3269 3324 4484 6035 7897 7954 }
+}

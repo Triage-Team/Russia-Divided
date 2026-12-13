@@ -1,0 +1,16 @@
+state = {
+    id = 5
+    name = "STATE_5"
+    manpower = 980000
+    state_category = city
+    history = {
+        owner = KOL
+        add_core_of = KOL
+        victory_points = { 2027 10 }
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+        }
+    }
+    provinces = { 192 598 656 822 1294 1447 1489 2027 2179 2374 2432 2691 2726 2897 3179 3213 3366 3385 3468 4174 4196 4231 4787 4899 4993 5085 5135 5229 5635 5700 6195 7028 7037 7110 7125 7141 7170 7208 7218 7234 7245 7282 7320 7335 7365 7368 7374 }
+}

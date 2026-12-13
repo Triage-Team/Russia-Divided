@@ -1,0 +1,12 @@
+characters = {
+    MSK_rd_head = {
+        name = RD_MSK_leader
+        portraits = { civilian = { large = "GFX_RD_MSK_card" } }
+        country_leader = {
+            ideology = rd_municipal
+            desc = RD_MSK_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

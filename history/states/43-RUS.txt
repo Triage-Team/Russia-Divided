@@ -1,0 +1,17 @@
+state = {
+    id = 43
+    name = "STATE_43"
+    manpower = 4770000
+    state_category = metropolis
+    history = {
+        owner = RUS
+        add_core_of = RUS
+        victory_points = { 6454 20 }
+        victory_points = { 8122 5 }
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 6
+        }
+    }
+    provinces = { 63 388 425 620 654 913 1717 1927 2114 2400 2422 2489 2747 2993 3261 3500 3702 3745 3957 4053 4240 4278 4378 4443 4522 4862 4873 5209 5273 5331 5415 6216 6268 6454 8020 8071 8122 8128 8162 8167 8175 8184 8206 8207 8240 }
+}

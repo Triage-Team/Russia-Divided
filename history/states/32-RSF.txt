@@ -1,0 +1,16 @@
+state = {
+    id = 32
+    name = "STATE_32"
+    manpower = 1340000
+    state_category = city
+    history = {
+        owner = RSF
+        add_core_of = RSF
+        victory_points = { 8010 10 }
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+        }
+    }
+    provinces = { 2177 5021 5223 5259 5536 5941 6309 7994 7996 8010 8026 }
+}

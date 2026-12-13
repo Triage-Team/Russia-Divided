@@ -1,0 +1,17 @@
+capital = 19
+set_research_slots = 2
+set_stability = 0.53
+set_war_support = 0.24
+set_politics = {
+    ruling_party = rd_conservative
+    last_election = "1991.6.12"
+    election_frequency = 48
+    elections_allowed = yes
+}
+set_popularities = {
+    rd_conservative = 57
+    democratic = 21
+    rd_socialism = 14
+    rd_presidential = 8
+}
+recruit_character = PLS_rd_head

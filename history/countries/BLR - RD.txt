@@ -1,0 +1,17 @@
+capital = 15
+set_research_slots = 3
+set_stability = 0.47
+set_war_support = 0.24
+set_politics = {
+    ruling_party = democratic
+    last_election = "1991.6.12"
+    election_frequency = 48
+    elections_allowed = yes
+}
+set_popularities = {
+    democratic = 54
+    rd_conservative = 23
+    rd_socdem = 15
+    rd_natdem = 8
+}
+recruit_character = BLR_rd_head

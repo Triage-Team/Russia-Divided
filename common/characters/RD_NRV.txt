@@ -1,0 +1,12 @@
+characters = {
+    NRV_rd_head = {
+        name = RD_NRV_leader
+        portraits = { civilian = { large = "GFX_RD_NRV_card" } }
+        country_leader = {
+            ideology = rd_autonomy
+            desc = RD_NRV_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

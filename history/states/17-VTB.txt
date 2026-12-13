@@ -1,0 +1,18 @@
+state = {
+    id = 17
+    name = "STATE_17"
+    manpower = 1390000
+    state_category = city
+    history = {
+        owner = VTB
+        add_core_of = VTB
+        victory_points = { 7741 10 }
+        victory_points = { 4439 5 }
+        victory_points = { 5841 5 }
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+        }
+    }
+    provinces = { 1466 4190 4241 4311 4439 5044 5471 5831 5841 5900 7681 7724 7734 7741 }
+}

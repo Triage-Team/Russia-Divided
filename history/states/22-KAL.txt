@@ -1,0 +1,16 @@
+state = {
+    id = 22
+    name = "STATE_22"
+    manpower = 890000
+    state_category = city
+    history = {
+        owner = KAL
+        add_core_of = KAL
+        victory_points = { 5772 10 }
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+        }
+    }
+    provinces = { 2737 4725 5481 5772 6661 7496 7529 7553 }
+}

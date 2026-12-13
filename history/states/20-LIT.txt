@@ -1,0 +1,17 @@
+state = {
+    id = 20
+    name = "STATE_20"
+    manpower = 3560000
+    state_category = metropolis
+    history = {
+        owner = LIT
+        add_core_of = LIT
+        victory_points = { 5944 20 }
+        victory_points = { 3472 5 }
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 5
+        }
+    }
+    provinces = { 119 2497 2838 2905 3252 3472 3864 3878 4132 4350 4423 4549 4693 4732 5764 5889 5944 5946 5994 6328 6545 7492 7509 7546 7560 7563 7567 7575 7586 7598 7604 7618 7630 7631 }
+}

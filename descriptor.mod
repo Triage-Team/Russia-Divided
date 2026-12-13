@@ -1,4 +1,4 @@
-version="1"
+version="0.1.0"
 replace_path="common/ai_areas"
 replace_path="common/ai_equipment"
 replace_path="common/ai_focuses"
@@ -44,5 +44,8 @@ tags={
 	"Gameplay"
 	"Graphics"
 }
-name="russia divided"
-supported_version="1.14.*"
+name="Russia Divided"
+supported_version="1.20.*"
+replace_path="common/bookmarks"
+replace_path="common/ideologies"
+replace_path="history/diplomacy"

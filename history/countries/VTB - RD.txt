@@ -1,0 +1,17 @@
+capital = 17
+set_research_slots = 2
+set_stability = 0.55
+set_war_support = 0.24
+set_politics = {
+    ruling_party = rd_socdem
+    last_election = "1991.6.12"
+    election_frequency = 48
+    elections_allowed = yes
+}
+set_popularities = {
+    rd_socdem = 58
+    rd_socialism = 21
+    democratic = 14
+    rd_natdem = 7
+}
+recruit_character = VTB_rd_head

@@ -1,0 +1,17 @@
+state = {
+    id = 15
+    name = "STATE_15"
+    manpower = 3430000
+    state_category = metropolis
+    history = {
+        owner = BLR
+        add_core_of = BLR
+        victory_points = { 7753 20 }
+        victory_points = { 6625 5 }
+        buildings = {
+            infrastructure = 3
+            industrial_complex = 5
+        }
+    }
+    provinces = { 673 1445 1806 1868 2196 3071 3340 4369 4847 5368 5851 6504 6625 7703 7711 7753 7763 }
+}

@@ -1,0 +1,17 @@
+capital = 27
+set_research_slots = 2
+set_stability = 0.54
+set_war_support = 0.24
+set_politics = {
+    ruling_party = rd_natdem
+    last_election = "1991.6.12"
+    election_frequency = 48
+    elections_allowed = yes
+}
+set_popularities = {
+    rd_natdem = 58
+    democratic = 21
+    rd_conservative = 14
+    rd_nationalism = 7
+}
+recruit_character = VLD_rd_head

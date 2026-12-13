@@ -1,0 +1,17 @@
+capital = 36
+set_research_slots = 2
+set_stability = 0.32
+set_war_support = 0.36
+set_politics = {
+    ruling_party = communism
+    last_election = "1991.6.12"
+    election_frequency = 48
+    elections_allowed = no
+}
+set_popularities = {
+    communism = 47
+    rd_socialism = 26
+    rd_conservative = 17
+    rd_totalism = 10
+}
+recruit_character = SOV_rd_head

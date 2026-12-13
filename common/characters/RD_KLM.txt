@@ -1,0 +1,12 @@
+characters = {
+    KLM_rd_head = {
+        name = RD_KLM_leader
+        portraits = { civilian = { large = "GFX_RD_KLM_card" } }
+        country_leader = {
+            ideology = rd_board
+            desc = RD_KLM_bio
+            expire = "2050.1.1.1"
+            id = -1
+        }
+    }
+}

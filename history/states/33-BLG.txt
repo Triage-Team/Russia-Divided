@@ -1,0 +1,17 @@
+state = {
+    id = 33
+    name = "STATE_33"
+    manpower = 1410000
+    state_category = city
+    history = {
+        owner = BLG
+        add_core_of = BLG
+        victory_points = { 8064 10 }
+        victory_points = { 8074 5 }
+        buildings = {
+            infrastructure = 2
+            industrial_complex = 2
+        }
+    }
+    provinces = { 1874 2655 3185 3703 4631 5293 6127 6350 8046 8048 8064 8073 8074 8095 8131 }
+}
